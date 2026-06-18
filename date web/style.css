@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* ================= PAGES ================= */
+.page {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    gap: 15px;
+}
+
+/* ================= COLORS ================= */
+.pink { background: #ffd6e7; }
+.purple { background: #d9ccff; }
+.turquoise { background: #bff6f2; }
+.peach { background: #ffd6c9; }
+.blue { background: #cfe8ff; }
+
+/* ================= TEXT ================= */
+h1 {
+    font-size: 1.6rem;
+    max-width: 90%;
+    margin-bottom: 20px;
+}
+
+/* ================= BUTTON RESET ================= */
+button {
+    all: unset;
+    cursor: pointer;
+
+    padding: 12px 18px;
+    border-radius: 999px;
+
+    font-size: 1rem;
+    font-weight: 600;
+    text-align: center;
+
+    color: white;
+
+    background: rgba(255, 255, 255, 0.20);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+
+    transition: transform 0.2s ease, background 0.2s ease;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+}
+
+/* hover */
+button:hover {
+    background: rgba(255, 255, 255, 0.30);
+}
+
+/* click */
+button:active {
+    transform: scale(0.95);
+}
+
+/* ================= 🔥 FIXED YES / NO (NO FLEX = NO STACKING) ================= */
+.buttons {
+    width: 100%;
+    text-align: center;
+}
+
+/* force buttons side-by-side ALWAYS */
+#yesBtn,
+#noBtn {
+    display: inline-flex !important;
+    margin: 0 10px;
+    vertical-align: middle;
+}
+
+/* YES scaling anchor */
+#yesBtn {
+    transform-origin: center;
+}
+
+/* NO floating behavior later */
+#noBtn {
+    position: fixed;
+    z-index: 999;
+}
+
+/* ================= OPTIONS ================= */
+.options {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    max-width: 90%;
+}
+
+/* ================= HIGHLIGHT ================= */
+.selected {
+    background: rgba(255, 255, 255, 0.9) !important;
+    color: black !important;
+    transform: scale(1.06);
+}
+
+/* ================= SUMMARY ================= */
+.summary-card {
+    background: rgba(255, 255, 255, 0.25);
+    padding: 25px;
+    border-radius: 25px;
+    backdrop-filter: blur(10px);
+    max-width: 90%;
+
+    font-weight: 700;
+}
+
+.summary-card p {
+    font-weight: 600;
+    font-size: 1.05rem;
+    margin: 6px 0;
+}
+
+/* ================= NEXT BUTTON ================= */
+.next {
+    background: rgba(255, 255, 255, 0.9);
+    color: black;
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 600px) {
+    button {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    h1 {
+        font-size: 1.3rem;
+    }
+}
